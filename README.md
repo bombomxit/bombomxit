@@ -15,8 +15,7 @@ Most of my work sits in private company repositories. These are the ones I can s
 <p>
 <a href="https://bombomxit.github.io/system-design-vi/"><picture>
   <source media="(max-width: 600px)" srcset="assets/system-design-narrow.png">
-  <img src="assets/system-design.png" width="100%" alt="System Design in Vietnamese. Look up a pattern by name, by book or by subject. Open the site.">
-</picture></a>
+  <img src="assets/system-design.png" width="100%" alt="System Design in Vietnamese. Look up a pattern by name, by book or by subject. Open the site."></picture></a>
 </p>
 
 More than 80 short pages. Each one starts from something that broke, then shows the fix and what it costs. [Read the source](https://github.com/bombomxit/system-design-vi) or [ask for a topic](https://github.com/bombomxit/system-design-vi/issues/new).
@@ -28,16 +27,14 @@ More than 80 short pages. Each one starts from something that broke, then shows 
   <source media="(max-width: 1279px)" srcset="assets/inboxpilot.png 2.45x">
   <source media="(max-width: 1295px)" srcset="assets/inboxpilot.png 2.02x">
   <source media="(min-width: 1296px)" srcset="assets/inboxpilot.png 1.985x">
-  <img src="assets/inboxpilot.png" alt="InboxPilot Local. Unread mail from several Gmail accounts in one popup. No server.">
-</picture></a>
+  <img src="assets/inboxpilot.png" alt="InboxPilot Local. Unread mail from several Gmail accounts in one popup. No server."></picture></a>
 <a href="https://github.com/bombomxit/m-lab-logistic-regression"><picture>
   <source media="(max-width: 1011px)" srcset="assets/ml-lab.png 2x">
   <source media="(max-width: 1139px)" srcset="assets/ml-lab.png 3x">
   <source media="(max-width: 1279px)" srcset="assets/ml-lab.png 2.45x">
   <source media="(max-width: 1295px)" srcset="assets/ml-lab.png 2.02x">
   <source media="(min-width: 1296px)" srcset="assets/ml-lab.png 1.985x">
-  <img src="assets/ml-lab.png" alt="ML Lab. Upload a CSV, train a model, try a prediction. Coursework.">
-</picture></a>
+  <img src="assets/ml-lab.png" alt="ML Lab. Upload a CSV, train a model, try a prediction. Coursework."></picture></a>
 </p>
 
 ## What I do
