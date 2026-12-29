@@ -3,7 +3,7 @@
   <img src="assets/header.svg" width="100%" alt="Full-stack developer in Vietnam. I build from the button to the server. A red Save button is connected to an API, a database and a server rack.">
 </picture>
 
-I take a feature from the first conversation to production, and I look after it once people are using it.
+I have six years of experience in software, as a full-stack developer and a DevOps engineer. I take a feature from the first conversation to production, and I look after it once people are using it.
 
 <a href="https://www.linkedin.com/in/nguyenminhtoan1998/"><img src="assets/stack/linkedin.svg" height="30" alt="LinkedIn"></a>
 <a href="https://www.facebook.com/toannguyenminh.dev/"><img src="assets/stack/facebook.svg" height="30" alt="Facebook"></a>
@@ -80,4 +80,6 @@ Upload a CSV, train a logistic regression, see how well it did, then try a predi
 
 I work with AI agents every day. They write most of the code. I decide what gets built, review it, and answer for it.
 
-Right now I'm learning machine learning and high availability.
+I'm also a master's student in Computer Science, and I'm learning machine learning and high availability. I want to become a solution architect.
+
+In my free time I play and watch football with my friends.
