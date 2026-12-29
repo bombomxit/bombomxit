@@ -3,7 +3,7 @@
   <img src="assets/header.svg" width="100%" alt="Full-stack developer in Vietnam. I build from the button to the server. A red Save button is connected to an API, a database and a server rack.">
 </picture>
 
-I have six years of experience in software, as a full-stack developer and a DevOps engineer. I take a feature from the first conversation to production, and I look after it once people are using it.
+I have six years of experience in software. Now I work as a full-stack developer and a DevOps engineer. I take a feature from the first conversation to production, and I look after it once people are using it.
 
 <a href="https://www.linkedin.com/in/nguyenminhtoan1998/"><img src="assets/stack/linkedin.svg" height="30" alt="LinkedIn"></a>
 <a href="https://www.facebook.com/toannguyenminh.dev/"><img src="assets/stack/facebook.svg" height="30" alt="Facebook"></a>
