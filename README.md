@@ -59,6 +59,13 @@ I have six years of experience in software. Now I work as a full-stack developer
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://bombomxit.github.io/system-design-vi/"><img src="assets/system-design.jpg" width="100%" alt="A map of a web shop with Redis switched off. The API, Postgres and the customer are marked as affected."></a>
+<h3><a href="https://github.com/bombomxit/system-design-vi">System Design in Vietnamese</a></h3>
+Short lessons that each start from an incident. Switch off Redis and see what breaks. <a href="https://bombomxit.github.io/system-design-vi/">Open the site</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/bombomxit/email-checker"><img src="assets/inboxpilot.jpg" width="100%" alt="InboxPilot Local showing three sample mailboxes and their unread mail in one popup"></a>
 <h3><a href="https://github.com/bombomxit/email-checker">InboxPilot Local</a></h3>
