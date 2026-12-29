@@ -5,6 +5,7 @@
 
 I take a feature from the first conversation to production, and I look after it once people are using it.
 
+<a href="https://www.linkedin.com/in/nguyenminhtoan1998/"><img src="assets/stack/linkedin.svg" height="30" alt="LinkedIn"></a>
 <a href="https://www.facebook.com/toannguyenminh.dev/"><img src="assets/stack/facebook.svg" height="30" alt="Facebook"></a>
 
 ## What I do
