@@ -5,6 +5,8 @@
 
 I take a feature from the first conversation to production, and I look after it once people are using it.
 
+<a href="https://www.facebook.com/toannguyenminh.dev/"><img src="assets/stack/facebook.svg" height="30" alt="Facebook"></a>
+
 ## What I do
 
 - **Backend:** APIs, permissions, background jobs, and queries that stay fast when the tables get big.
