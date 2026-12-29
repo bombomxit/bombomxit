@@ -21,8 +21,24 @@ Most of my work sits in private company repositories. These are the ones I can s
 
 More than 80 short pages. Each one starts from something that broke, then shows the fix and what it costs. [Read the source](https://github.com/bombomxit/system-design-vi) or [ask for a topic](https://github.com/bombomxit/system-design-vi/issues/new).
 
-<a href="https://github.com/bombomxit/email-checker"><img src="assets/inboxpilot.png" width="420" alt="InboxPilot Local. Unread mail from several Gmail accounts in one popup. No server."></a>
-<a href="https://github.com/bombomxit/m-lab-logistic-regression"><img src="assets/ml-lab.png" width="420" alt="ML Lab. Upload a CSV, train a model, try a prediction. Coursework."></a>
+<p>
+<a href="https://github.com/bombomxit/email-checker"><picture>
+  <source media="(max-width: 1011px)" srcset="assets/inboxpilot.png 2x">
+  <source media="(max-width: 1139px)" srcset="assets/inboxpilot.png 3x">
+  <source media="(max-width: 1279px)" srcset="assets/inboxpilot.png 2.45x">
+  <source media="(max-width: 1295px)" srcset="assets/inboxpilot.png 2.02x">
+  <source media="(min-width: 1296px)" srcset="assets/inboxpilot.png 1.985x">
+  <img src="assets/inboxpilot.png" alt="InboxPilot Local. Unread mail from several Gmail accounts in one popup. No server.">
+</picture></a>
+<a href="https://github.com/bombomxit/m-lab-logistic-regression"><picture>
+  <source media="(max-width: 1011px)" srcset="assets/ml-lab.png 2x">
+  <source media="(max-width: 1139px)" srcset="assets/ml-lab.png 3x">
+  <source media="(max-width: 1279px)" srcset="assets/ml-lab.png 2.45x">
+  <source media="(max-width: 1295px)" srcset="assets/ml-lab.png 2.02x">
+  <source media="(min-width: 1296px)" srcset="assets/ml-lab.png 1.985x">
+  <img src="assets/ml-lab.png" alt="ML Lab. Upload a CSV, train a model, try a prediction. Coursework.">
+</picture></a>
+</p>
 
 ## What I do
 
